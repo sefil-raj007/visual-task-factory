@@ -1,0 +1,3458 @@
+[
+  {
+    "task_id": "charts_bar_extrema_easy_2026_3236b7_combined_stress",
+    "category": "charts",
+    "subtype": "bar_extrema",
+    "difficulty": "easy",
+    "seed": 2026,
+    "question": "Looking at the bar chart, which category has the shortest bar? Reply with the exact category name.",
+    "image_path": "outputs\\demo_stress\\images\\charts_bar_extrema_easy_2026_3236b7_combined_stress.png",
+    "ground_truth": {
+      "answer": "North",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "North (25)"
+      ],
+      "metadata": {
+        "values": {
+          "North": 25,
+          "South": 94,
+          "East": 59,
+          "West": 39,
+          "Central": 81
+        },
+        "mode": "shortest"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "bar",
+      "comparison",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "labels": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Central"
+      ],
+      "values": [
+        25,
+        94,
+        59,
+        39,
+        81
+      ],
+      "target": "North",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_bar_difference_easy_2027_4ad86c_combined_stress",
+    "category": "charts",
+    "subtype": "bar_difference",
+    "difficulty": "easy",
+    "seed": 2027,
+    "question": "What is the numeric difference between West and Central (West minus Central)?",
+    "image_path": "outputs\\demo_stress\\images\\charts_bar_difference_easy_2027_4ad86c_combined_stress.png",
+    "ground_truth": {
+      "answer": "18",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "a": "West",
+        "b": "Central",
+        "values": {
+          "North": 35,
+          "South": 18,
+          "East": 90,
+          "West": 68,
+          "Central": 50
+        }
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "bar",
+      "arithmetic",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "labels": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Central"
+      ],
+      "values": [
+        35,
+        18,
+        90,
+        68,
+        50
+      ],
+      "pair": [
+        "West",
+        "Central"
+      ],
+      "diff": 18,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_line_peak_easy_2028_d96c76_combined_stress",
+    "category": "charts",
+    "subtype": "line_peak",
+    "difficulty": "easy",
+    "seed": 2028,
+    "question": "In which month does the line chart reach its highest value? Reply with the month abbreviation.",
+    "image_path": "outputs\\demo_stress\\images\\charts_line_peak_easy_2028_d96c76_combined_stress.png",
+    "ground_truth": {
+      "answer": "Feb",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "series": {
+          "Jan": 46,
+          "Feb": 72,
+          "Mar": 36,
+          "Apr": 43,
+          "May": 33,
+          "Jun": 37
+        },
+        "peak_value": 72
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "line",
+      "peak",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "y": [
+        46,
+        72,
+        36,
+        43,
+        33,
+        37
+      ],
+      "peak_month": "Feb",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_bar_extrema_medium_2029_05cb4b_combined_stress",
+    "category": "charts",
+    "subtype": "bar_extrema",
+    "difficulty": "medium",
+    "seed": 2029,
+    "question": "Looking at the bar chart, which category has the shortest bar? Reply with the exact category name.",
+    "image_path": "outputs\\demo_stress\\images\\charts_bar_extrema_medium_2029_05cb4b_combined_stress.png",
+    "ground_truth": {
+      "answer": "Geo",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "Geo (32)"
+      ],
+      "metadata": {
+        "values": {
+          "Solar": 54,
+          "Wind": 44,
+          "Hydro": 67,
+          "Nuclear": 80,
+          "Geo": 32,
+          "Tidal": 59,
+          "Bio": 73
+        },
+        "mode": "shortest"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "bar",
+      "comparison",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "labels": [
+        "Solar",
+        "Wind",
+        "Hydro",
+        "Nuclear",
+        "Geo",
+        "Tidal",
+        "Bio"
+      ],
+      "values": [
+        54,
+        44,
+        67,
+        80,
+        32,
+        59,
+        73
+      ],
+      "target": "Geo",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_bar_difference_medium_2030_6f9651_combined_stress",
+    "category": "charts",
+    "subtype": "bar_difference",
+    "difficulty": "medium",
+    "seed": 2030,
+    "question": "What is the numeric difference between Beta and Delta (Beta minus Delta)?",
+    "image_path": "outputs\\demo_stress\\images\\charts_bar_difference_medium_2030_6f9651_combined_stress.png",
+    "ground_truth": {
+      "answer": "21",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "a": "Beta",
+        "b": "Delta",
+        "values": {
+          "Alpha": 78,
+          "Beta": 71,
+          "Gamma": 44,
+          "Delta": 50,
+          "Epsilon": 59,
+          "Zeta": 21,
+          "Eta": 33
+        }
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "bar",
+      "arithmetic",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "labels": [
+        "Alpha",
+        "Beta",
+        "Gamma",
+        "Delta",
+        "Epsilon",
+        "Zeta",
+        "Eta"
+      ],
+      "values": [
+        78,
+        71,
+        44,
+        50,
+        59,
+        21,
+        33
+      ],
+      "pair": [
+        "Beta",
+        "Delta"
+      ],
+      "diff": 21,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_line_peak_medium_2031_7f09c3_combined_stress",
+    "category": "charts",
+    "subtype": "line_peak",
+    "difficulty": "medium",
+    "seed": 2031,
+    "question": "In which month does the line chart reach its highest value? Reply with the month abbreviation.",
+    "image_path": "outputs\\demo_stress\\images\\charts_line_peak_medium_2031_7f09c3_combined_stress.png",
+    "ground_truth": {
+      "answer": "Jan",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "series": {
+          "Jan": 68,
+          "Feb": 27,
+          "Mar": 51,
+          "Apr": 52,
+          "May": 38,
+          "Jun": 35,
+          "Jul": 51,
+          "Aug": 58
+        },
+        "peak_value": 68
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "line",
+      "peak",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug"
+      ],
+      "y": [
+        68,
+        27,
+        51,
+        52,
+        38,
+        35,
+        51,
+        58
+      ],
+      "peak_month": "Jan",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_bar_extrema_hard_2032_bec5bb_combined_stress",
+    "category": "charts",
+    "subtype": "bar_extrema",
+    "difficulty": "hard",
+    "seed": 2032,
+    "question": "Looking at the bar chart, which category has the tallest bar? Reply with the exact category name.",
+    "image_path": "outputs\\demo_stress\\images\\charts_bar_extrema_hard_2032_bec5bb_combined_stress.png",
+    "ground_truth": {
+      "answer": "Gas",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "Gas (49)"
+      ],
+      "metadata": {
+        "values": {
+          "Solar": 26,
+          "Wind": 30,
+          "Hydro": 21,
+          "Nuclear": 45,
+          "Geo": 47,
+          "Tidal": 34,
+          "Bio": 37,
+          "Gas": 49,
+          "Storage": 40
+        },
+        "mode": "tallest"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "bar",
+      "comparison",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "labels": [
+        "Solar",
+        "Wind",
+        "Hydro",
+        "Nuclear",
+        "Geo",
+        "Tidal",
+        "Bio",
+        "Gas",
+        "Storage"
+      ],
+      "values": [
+        26,
+        30,
+        21,
+        45,
+        47,
+        34,
+        37,
+        49,
+        40
+      ],
+      "target": "Gas",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_bar_difference_hard_2033_aa08b6_combined_stress",
+    "category": "charts",
+    "subtype": "bar_difference",
+    "difficulty": "hard",
+    "seed": 2033,
+    "question": "What is the numeric difference between Gamma and Iota (Gamma minus Iota)?",
+    "image_path": "outputs\\demo_stress\\images\\charts_bar_difference_hard_2033_aa08b6_combined_stress.png",
+    "ground_truth": {
+      "answer": "13",
+      "answer_type": "numeric",
+      "tolerance": 3.0,
+      "aliases": [],
+      "metadata": {
+        "a": "Gamma",
+        "b": "Iota",
+        "values": {
+          "Alpha": 47,
+          "Beta": 32,
+          "Gamma": 49,
+          "Delta": 43,
+          "Epsilon": 30,
+          "Zeta": 41,
+          "Eta": 25,
+          "Theta": 52,
+          "Iota": 36
+        }
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "bar",
+      "arithmetic",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "labels": [
+        "Alpha",
+        "Beta",
+        "Gamma",
+        "Delta",
+        "Epsilon",
+        "Zeta",
+        "Eta",
+        "Theta",
+        "Iota"
+      ],
+      "values": [
+        47,
+        32,
+        49,
+        43,
+        30,
+        41,
+        25,
+        52,
+        36
+      ],
+      "pair": [
+        "Gamma",
+        "Iota"
+      ],
+      "diff": 13,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "charts_line_peak_hard_2034_71c533_combined_stress",
+    "category": "charts",
+    "subtype": "line_peak",
+    "difficulty": "hard",
+    "seed": 2034,
+    "question": "In which month does the Primary Series reach its highest value? Reply with the month abbreviation.",
+    "image_path": "outputs\\demo_stress\\images\\charts_line_peak_hard_2034_71c533_combined_stress.png",
+    "ground_truth": {
+      "answer": "Sep",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "series": {
+          "Jan": 57,
+          "Feb": 43,
+          "Mar": 59,
+          "Apr": 41,
+          "May": 27,
+          "Jun": 35,
+          "Jul": 54,
+          "Aug": 48,
+          "Sep": 63,
+          "Oct": 46
+        },
+        "peak_value": 63
+      }
+    },
+    "choices": [],
+    "tags": [
+      "chart",
+      "line",
+      "peak",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ],
+      "y": [
+        57,
+        43,
+        59,
+        41,
+        27,
+        35,
+        54,
+        48,
+        63,
+        46
+      ],
+      "peak_month": "Sep",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_relative_position_easy_2035_768403_combined_stress",
+    "category": "spatial",
+    "subtype": "relative_position",
+    "difficulty": "easy",
+    "seed": 2035,
+    "question": "What geometric shape is immediately to the right of the amber square?",
+    "image_path": "outputs\\demo_stress\\images\\spatial_relative_position_easy_2035_768403_combined_stress.png",
+    "ground_truth": {
+      "answer": "square",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "blue square"
+      ],
+      "metadata": {
+        "sequence": [
+          [
+            "purple",
+            "triangle"
+          ],
+          [
+            "amber",
+            "square"
+          ],
+          [
+            "blue",
+            "square"
+          ]
+        ],
+        "anchor_idx": 1,
+        "target_idx": 2
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "relative-position",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "items": [
+        [
+          "purple",
+          "triangle"
+        ],
+        [
+          "amber",
+          "square"
+        ],
+        [
+          "blue",
+          "square"
+        ]
+      ],
+      "direction": "right",
+      "anchor": [
+        "amber",
+        "square"
+      ],
+      "target": [
+        "blue",
+        "square"
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_occlusion_layering_easy_2036_f8c79c_combined_stress",
+    "category": "spatial",
+    "subtype": "occlusion_layering",
+    "difficulty": "easy",
+    "seed": 2036,
+    "question": "Several shapes are stacked and overlapping. Which color is the shape on the VERY TOP layer (completely unoccluded)? Reply with the color name.",
+    "image_path": "outputs\\demo_stress\\images\\spatial_occlusion_layering_easy_2036_f8c79c_combined_stress.png",
+    "ground_truth": {
+      "answer": "pink",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "pink square"
+      ],
+      "metadata": {
+        "bottom_to_top": [
+          [
+            "slate",
+            "triangle"
+          ],
+          [
+            "green",
+            "diamond"
+          ],
+          [
+            "pink",
+            "square"
+          ]
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "occlusion",
+      "depth",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "layers_bottom_to_top": [
+        [
+          "slate",
+          "triangle"
+        ],
+        [
+          "green",
+          "diamond"
+        ],
+        [
+          "pink",
+          "square"
+        ]
+      ],
+      "top": [
+        "pink",
+        "square"
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_grid_navigation_easy_2037_4530ae_combined_stress",
+    "category": "spatial",
+    "subtype": "grid_navigation",
+    "difficulty": "easy",
+    "seed": 2037,
+    "question": "Using only orthogonal moves (up, down, left, right) and avoiding dark obstacle cells, what is the minimum number of steps required to travel from S to G?",
+    "image_path": "outputs\\demo_stress\\images\\spatial_grid_navigation_easy_2037_4530ae_combined_stress.png",
+    "ground_truth": {
+      "answer": "6",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "grid_size": 4,
+        "walls": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "shortest_steps": 6
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "planning",
+      "grid",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "size": 4,
+      "walls": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "shortest": 6,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_relative_position_medium_2038_069cf9_combined_stress",
+    "category": "spatial",
+    "subtype": "relative_position",
+    "difficulty": "medium",
+    "seed": 2038,
+    "question": "What geometric shape is immediately to the left of the red triangle?",
+    "image_path": "outputs\\demo_stress\\images\\spatial_relative_position_medium_2038_069cf9_combined_stress.png",
+    "ground_truth": {
+      "answer": "diamond",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "green diamond"
+      ],
+      "metadata": {
+        "sequence": [
+          [
+            "purple",
+            "hexagon"
+          ],
+          [
+            "amber",
+            "circle"
+          ],
+          [
+            "green",
+            "diamond"
+          ],
+          [
+            "red",
+            "triangle"
+          ],
+          [
+            "pink",
+            "hexagon"
+          ]
+        ],
+        "anchor_idx": 3,
+        "target_idx": 2
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "relative-position",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "items": [
+        [
+          "purple",
+          "hexagon"
+        ],
+        [
+          "amber",
+          "circle"
+        ],
+        [
+          "green",
+          "diamond"
+        ],
+        [
+          "red",
+          "triangle"
+        ],
+        [
+          "pink",
+          "hexagon"
+        ]
+      ],
+      "direction": "left",
+      "anchor": [
+        "red",
+        "triangle"
+      ],
+      "target": [
+        "green",
+        "diamond"
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_occlusion_layering_medium_2039_7b59cd_combined_stress",
+    "category": "spatial",
+    "subtype": "occlusion_layering",
+    "difficulty": "medium",
+    "seed": 2039,
+    "question": "Several shapes are stacked and overlapping. Which color is the shape on the VERY TOP layer (completely unoccluded)? Reply with the color name.",
+    "image_path": "outputs\\demo_stress\\images\\spatial_occlusion_layering_medium_2039_7b59cd_combined_stress.png",
+    "ground_truth": {
+      "answer": "blue",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "blue triangle"
+      ],
+      "metadata": {
+        "bottom_to_top": [
+          [
+            "teal",
+            "circle"
+          ],
+          [
+            "amber",
+            "triangle"
+          ],
+          [
+            "green",
+            "circle"
+          ],
+          [
+            "slate",
+            "triangle"
+          ],
+          [
+            "blue",
+            "triangle"
+          ]
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "occlusion",
+      "depth",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "layers_bottom_to_top": [
+        [
+          "teal",
+          "circle"
+        ],
+        [
+          "amber",
+          "triangle"
+        ],
+        [
+          "green",
+          "circle"
+        ],
+        [
+          "slate",
+          "triangle"
+        ],
+        [
+          "blue",
+          "triangle"
+        ]
+      ],
+      "top": [
+        "blue",
+        "triangle"
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_grid_navigation_medium_2040_d3e439_combined_stress",
+    "category": "spatial",
+    "subtype": "grid_navigation",
+    "difficulty": "medium",
+    "seed": 2040,
+    "question": "Using only orthogonal moves (up, down, left, right) and avoiding dark obstacle cells, what is the minimum number of steps required to travel from S to G?",
+    "image_path": "outputs\\demo_stress\\images\\spatial_grid_navigation_medium_2040_d3e439_combined_stress.png",
+    "ground_truth": {
+      "answer": "8",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "grid_size": 5,
+        "walls": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "shortest_steps": 8
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "planning",
+      "grid",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "size": 5,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "shortest": 8,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_relative_position_hard_2041_25b006_combined_stress",
+    "category": "spatial",
+    "subtype": "relative_position",
+    "difficulty": "hard",
+    "seed": 2041,
+    "question": "What color is the shape immediately to the left of the red hexagon?",
+    "image_path": "outputs\\demo_stress\\images\\spatial_relative_position_hard_2041_25b006_combined_stress.png",
+    "ground_truth": {
+      "answer": "pink",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "pink hexagon"
+      ],
+      "metadata": {
+        "sequence": [
+          [
+            "blue",
+            "triangle"
+          ],
+          [
+            "pink",
+            "hexagon"
+          ],
+          [
+            "red",
+            "hexagon"
+          ],
+          [
+            "purple",
+            "diamond"
+          ],
+          [
+            "green",
+            "circle"
+          ],
+          [
+            "teal",
+            "triangle"
+          ]
+        ],
+        "anchor_idx": 2,
+        "target_idx": 1
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "relative-position",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "items": [
+        [
+          "blue",
+          "triangle"
+        ],
+        [
+          "pink",
+          "hexagon"
+        ],
+        [
+          "red",
+          "hexagon"
+        ],
+        [
+          "purple",
+          "diamond"
+        ],
+        [
+          "green",
+          "circle"
+        ],
+        [
+          "teal",
+          "triangle"
+        ]
+      ],
+      "direction": "left",
+      "anchor": [
+        "red",
+        "hexagon"
+      ],
+      "target": [
+        "pink",
+        "hexagon"
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_occlusion_layering_hard_2042_fade50_combined_stress",
+    "category": "spatial",
+    "subtype": "occlusion_layering",
+    "difficulty": "hard",
+    "seed": 2042,
+    "question": "Several shapes are stacked and overlapping. Which color is the shape on the VERY TOP layer (completely unoccluded)? Reply with the color name.",
+    "image_path": "outputs\\demo_stress\\images\\spatial_occlusion_layering_hard_2042_fade50_combined_stress.png",
+    "ground_truth": {
+      "answer": "slate",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "slate diamond"
+      ],
+      "metadata": {
+        "bottom_to_top": [
+          [
+            "amber",
+            "diamond"
+          ],
+          [
+            "blue",
+            "diamond"
+          ],
+          [
+            "green",
+            "diamond"
+          ],
+          [
+            "pink",
+            "triangle"
+          ],
+          [
+            "red",
+            "circle"
+          ],
+          [
+            "purple",
+            "diamond"
+          ],
+          [
+            "slate",
+            "diamond"
+          ]
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "occlusion",
+      "depth",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "layers_bottom_to_top": [
+        [
+          "amber",
+          "diamond"
+        ],
+        [
+          "blue",
+          "diamond"
+        ],
+        [
+          "green",
+          "diamond"
+        ],
+        [
+          "pink",
+          "triangle"
+        ],
+        [
+          "red",
+          "circle"
+        ],
+        [
+          "purple",
+          "diamond"
+        ],
+        [
+          "slate",
+          "diamond"
+        ]
+      ],
+      "top": [
+        "slate",
+        "diamond"
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "spatial_grid_navigation_hard_2043_3163f1_combined_stress",
+    "category": "spatial",
+    "subtype": "grid_navigation",
+    "difficulty": "hard",
+    "seed": 2043,
+    "question": "Using only orthogonal moves (up, down, left, right) and avoiding dark obstacle cells, what is the minimum number of steps required to travel from S to G?",
+    "image_path": "outputs\\demo_stress\\images\\spatial_grid_navigation_hard_2043_3163f1_combined_stress.png",
+    "ground_truth": {
+      "answer": "10",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "grid_size": 6,
+        "walls": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "shortest_steps": 10
+      }
+    },
+    "choices": [],
+    "tags": [
+      "spatial",
+      "planning",
+      "grid",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "size": 6,
+      "walls": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "shortest": 10,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_shape_color_count_easy_2044_a2ac77_combined_stress",
+    "category": "counting",
+    "subtype": "shape_color_count",
+    "difficulty": "easy",
+    "seed": 2044,
+    "question": "How many red squares appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_shape_color_count_easy_2044_a2ac77_combined_stress.png",
+    "ground_truth": {
+      "answer": "3",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "red",
+        "target_shape": "square",
+        "target_count": 3,
+        "total_objects": 5
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "shape_color_count",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "red square",
+      "target_count": 3,
+      "total_objects": 5,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_total_objects_easy_2045_dd70ea_combined_stress",
+    "category": "counting",
+    "subtype": "total_objects",
+    "difficulty": "easy",
+    "seed": 2045,
+    "question": "How many total geometric shapes appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_total_objects_easy_2045_dd70ea_combined_stress.png",
+    "ground_truth": {
+      "answer": "6",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "amber",
+        "target_shape": "triangle",
+        "target_count": 6,
+        "total_objects": 6
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "total_objects",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "amber triangle",
+      "target_count": 6,
+      "total_objects": 6,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_shape_color_count_easy_2046_5e1368_combined_stress",
+    "category": "counting",
+    "subtype": "shape_color_count",
+    "difficulty": "easy",
+    "seed": 2046,
+    "question": "How many amber triangles appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_shape_color_count_easy_2046_5e1368_combined_stress.png",
+    "ground_truth": {
+      "answer": "4",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "amber",
+        "target_shape": "triangle",
+        "target_count": 4,
+        "total_objects": 7
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "shape_color_count",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "amber triangle",
+      "target_count": 4,
+      "total_objects": 7,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_shape_color_count_medium_2047_adca10_combined_stress",
+    "category": "counting",
+    "subtype": "shape_color_count",
+    "difficulty": "medium",
+    "seed": 2047,
+    "question": "How many green squares appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_shape_color_count_medium_2047_adca10_combined_stress.png",
+    "ground_truth": {
+      "answer": "11",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "green",
+        "target_shape": "square",
+        "target_count": 11,
+        "total_objects": 20
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "shape_color_count",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "green square",
+      "target_count": 11,
+      "total_objects": 20,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_total_objects_medium_2048_4bbcce_combined_stress",
+    "category": "counting",
+    "subtype": "total_objects",
+    "difficulty": "medium",
+    "seed": 2048,
+    "question": "How many total geometric shapes appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_total_objects_medium_2048_4bbcce_combined_stress.png",
+    "ground_truth": {
+      "answer": "16",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "green",
+        "target_shape": "circle",
+        "target_count": 7,
+        "total_objects": 16
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "total_objects",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "green circle",
+      "target_count": 7,
+      "total_objects": 16,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_shape_color_count_medium_2049_76f43c_combined_stress",
+    "category": "counting",
+    "subtype": "shape_color_count",
+    "difficulty": "medium",
+    "seed": 2049,
+    "question": "How many green squares appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_shape_color_count_medium_2049_76f43c_combined_stress.png",
+    "ground_truth": {
+      "answer": "9",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "green",
+        "target_shape": "square",
+        "target_count": 9,
+        "total_objects": 18
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "shape_color_count",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "green square",
+      "target_count": 9,
+      "total_objects": 18,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_shape_color_count_hard_2050_34c5e7_combined_stress",
+    "category": "counting",
+    "subtype": "shape_color_count",
+    "difficulty": "hard",
+    "seed": 2050,
+    "question": "How many blue squares appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_shape_color_count_hard_2050_34c5e7_combined_stress.png",
+    "ground_truth": {
+      "answer": "9",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "blue",
+        "target_shape": "square",
+        "target_count": 9,
+        "total_objects": 22
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "shape_color_count",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "blue square",
+      "target_count": 9,
+      "total_objects": 22,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_total_objects_hard_2051_16f3f6_combined_stress",
+    "category": "counting",
+    "subtype": "total_objects",
+    "difficulty": "hard",
+    "seed": 2051,
+    "question": "How many total geometric shapes appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_total_objects_hard_2051_16f3f6_combined_stress.png",
+    "ground_truth": {
+      "answer": "21",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "amber",
+        "target_shape": "triangle",
+        "target_count": 9,
+        "total_objects": 21
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "total_objects",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "amber triangle",
+      "target_count": 9,
+      "total_objects": 21,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "counting_shape_color_count_hard_2052_7c738d_combined_stress",
+    "category": "counting",
+    "subtype": "shape_color_count",
+    "difficulty": "hard",
+    "seed": 2052,
+    "question": "How many purple circles appear in the image? Reply with an integer.",
+    "image_path": "outputs\\demo_stress\\images\\counting_shape_color_count_hard_2052_7c738d_combined_stress.png",
+    "ground_truth": {
+      "answer": "11",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "target_color": "purple",
+        "target_shape": "circle",
+        "target_count": 11,
+        "total_objects": 26
+      }
+    },
+    "choices": [],
+    "tags": [
+      "counting",
+      "shape_color_count",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "target": "purple circle",
+      "target_count": 11,
+      "total_objects": 26,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_analog_clock_easy_2053_e8e395_combined_stress",
+    "category": "instruments",
+    "subtype": "analog_clock",
+    "difficulty": "easy",
+    "seed": 2053,
+    "question": "What time is shown on the analog clock? Reply in HH:MM 12-hour format (e.g., 03:45).",
+    "image_path": "outputs\\demo_stress\\images\\instruments_analog_clock_easy_2053_e8e395_combined_stress.png",
+    "ground_truth": {
+      "answer": "07:30",
+      "answer_type": "time_hhmm",
+      "tolerance": 0.0,
+      "aliases": [
+        "7:30"
+      ],
+      "metadata": {
+        "hour": 7,
+        "minute": 30
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "clock",
+      "fine-grained",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "hour": 7,
+      "minute": 30,
+      "formatted": "07:30",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_radial_gauge_easy_2054_ed0efc_combined_stress",
+    "category": "instruments",
+    "subtype": "radial_gauge",
+    "difficulty": "easy",
+    "seed": 2054,
+    "question": "What numeric PSI reading (from 0 to 160) is the red needle pointing to on the gauge?",
+    "image_path": "outputs\\demo_stress\\images\\instruments_radial_gauge_easy_2054_ed0efc_combined_stress.png",
+    "ground_truth": {
+      "answer": "144",
+      "answer_type": "numeric",
+      "tolerance": 2.0,
+      "aliases": [],
+      "metadata": {
+        "max_val": 160,
+        "exact_value": 144
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "gauge",
+      "fine-grained",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "max_val": 160,
+      "value": 144,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_analog_clock_easy_2055_755b4b_combined_stress",
+    "category": "instruments",
+    "subtype": "analog_clock",
+    "difficulty": "easy",
+    "seed": 2055,
+    "question": "What time is shown on the analog clock? Reply in HH:MM 12-hour format (e.g., 03:45).",
+    "image_path": "outputs\\demo_stress\\images\\instruments_analog_clock_easy_2055_755b4b_combined_stress.png",
+    "ground_truth": {
+      "answer": "01:00",
+      "answer_type": "time_hhmm",
+      "tolerance": 0.0,
+      "aliases": [
+        "1:00"
+      ],
+      "metadata": {
+        "hour": 1,
+        "minute": 0
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "clock",
+      "fine-grained",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "hour": 1,
+      "minute": 0,
+      "formatted": "01:00",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_analog_clock_medium_2056_328d32_combined_stress",
+    "category": "instruments",
+    "subtype": "analog_clock",
+    "difficulty": "medium",
+    "seed": 2056,
+    "question": "What time is shown on the analog clock? Reply in HH:MM 12-hour format (e.g., 03:45).",
+    "image_path": "outputs\\demo_stress\\images\\instruments_analog_clock_medium_2056_328d32_combined_stress.png",
+    "ground_truth": {
+      "answer": "10:40",
+      "answer_type": "time_hhmm",
+      "tolerance": 2.0,
+      "aliases": [
+        "10:40"
+      ],
+      "metadata": {
+        "hour": 10,
+        "minute": 40
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "clock",
+      "fine-grained",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "hour": 10,
+      "minute": 40,
+      "formatted": "10:40",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_radial_gauge_medium_2057_32ca3c_combined_stress",
+    "category": "instruments",
+    "subtype": "radial_gauge",
+    "difficulty": "medium",
+    "seed": 2057,
+    "question": "What numeric PSI reading (from 0 to 200) is the red needle pointing to on the gauge?",
+    "image_path": "outputs\\demo_stress\\images\\instruments_radial_gauge_medium_2057_32ca3c_combined_stress.png",
+    "ground_truth": {
+      "answer": "180",
+      "answer_type": "numeric",
+      "tolerance": 4.0,
+      "aliases": [],
+      "metadata": {
+        "max_val": 200,
+        "exact_value": 180
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "gauge",
+      "fine-grained",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "max_val": 200,
+      "value": 180,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_analog_clock_medium_2058_381fca_combined_stress",
+    "category": "instruments",
+    "subtype": "analog_clock",
+    "difficulty": "medium",
+    "seed": 2058,
+    "question": "What time is shown on the analog clock? Reply in HH:MM 12-hour format (e.g., 03:45).",
+    "image_path": "outputs\\demo_stress\\images\\instruments_analog_clock_medium_2058_381fca_combined_stress.png",
+    "ground_truth": {
+      "answer": "02:30",
+      "answer_type": "time_hhmm",
+      "tolerance": 2.0,
+      "aliases": [
+        "2:30"
+      ],
+      "metadata": {
+        "hour": 2,
+        "minute": 30
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "clock",
+      "fine-grained",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "hour": 2,
+      "minute": 30,
+      "formatted": "02:30",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_analog_clock_hard_2059_4ff66c_combined_stress",
+    "category": "instruments",
+    "subtype": "analog_clock",
+    "difficulty": "hard",
+    "seed": 2059,
+    "question": "What time is shown on the analog clock? Reply in HH:MM 12-hour format (e.g., 03:45).",
+    "image_path": "outputs\\demo_stress\\images\\instruments_analog_clock_hard_2059_4ff66c_combined_stress.png",
+    "ground_truth": {
+      "answer": "11:54",
+      "answer_type": "time_hhmm",
+      "tolerance": 3.0,
+      "aliases": [
+        "11:54"
+      ],
+      "metadata": {
+        "hour": 11,
+        "minute": 54
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "clock",
+      "fine-grained",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "hour": 11,
+      "minute": 54,
+      "formatted": "11:54",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_radial_gauge_hard_2060_928d63_combined_stress",
+    "category": "instruments",
+    "subtype": "radial_gauge",
+    "difficulty": "hard",
+    "seed": 2060,
+    "question": "What numeric PSI reading (from 0 to 200) is the red needle pointing to on the gauge?",
+    "image_path": "outputs\\demo_stress\\images\\instruments_radial_gauge_hard_2060_928d63_combined_stress.png",
+    "ground_truth": {
+      "answer": "18",
+      "answer_type": "numeric",
+      "tolerance": 5.0,
+      "aliases": [],
+      "metadata": {
+        "max_val": 200,
+        "exact_value": 18
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "gauge",
+      "fine-grained",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "max_val": 200,
+      "value": 18,
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "instruments_analog_clock_hard_2061_fb974e_combined_stress",
+    "category": "instruments",
+    "subtype": "analog_clock",
+    "difficulty": "hard",
+    "seed": 2061,
+    "question": "What time is shown on the analog clock? Reply in HH:MM 12-hour format (e.g., 03:45).",
+    "image_path": "outputs\\demo_stress\\images\\instruments_analog_clock_hard_2061_fb974e_combined_stress.png",
+    "ground_truth": {
+      "answer": "02:41",
+      "answer_type": "time_hhmm",
+      "tolerance": 3.0,
+      "aliases": [
+        "2:41"
+      ],
+      "metadata": {
+        "hour": 2,
+        "minute": 41
+      }
+    },
+    "choices": [],
+    "tags": [
+      "instrument",
+      "clock",
+      "fine-grained",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "hour": 2,
+      "minute": 41,
+      "formatted": "02:41",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_cell_lookup_easy_2062_cebe59_combined_stress",
+    "category": "tables",
+    "subtype": "table_cell_lookup",
+    "difficulty": "easy",
+    "seed": 2062,
+    "question": "From the procurement table image, what is the Unit ($) price for SKU-587 (NVMe Array)?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_cell_lookup_easy_2062_cebe59_combined_stress.png",
+    "ground_truth": {
+      "answer": "105",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-148",
+            "item": "GPU Node",
+            "dept": "Networking",
+            "qty": 7,
+            "unit_price": 99,
+            "total": 693
+          },
+          {
+            "sku": "SKU-587",
+            "item": "NVMe Array",
+            "dept": "Networking",
+            "qty": 17,
+            "unit_price": 105,
+            "total": 1785
+          },
+          {
+            "sku": "SKU-930",
+            "item": "Edge Router",
+            "dept": "Storage",
+            "qty": 5,
+            "unit_price": 82,
+            "total": 410
+          },
+          {
+            "sku": "SKU-132",
+            "item": "Firewall Unit",
+            "dept": "Storage",
+            "qty": 10,
+            "unit_price": 128,
+            "total": 1280
+          }
+        ],
+        "target_dept": "Networking"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-148",
+          "item": "GPU Node",
+          "dept": "Networking",
+          "qty": 7,
+          "unit_price": 99,
+          "total": 693
+        },
+        {
+          "sku": "SKU-587",
+          "item": "NVMe Array",
+          "dept": "Networking",
+          "qty": 17,
+          "unit_price": 105,
+          "total": 1785
+        },
+        {
+          "sku": "SKU-930",
+          "item": "Edge Router",
+          "dept": "Storage",
+          "qty": 5,
+          "unit_price": 82,
+          "total": 410
+        },
+        {
+          "sku": "SKU-132",
+          "item": "Firewall Unit",
+          "dept": "Storage",
+          "qty": 10,
+          "unit_price": 128,
+          "total": 1280
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_aggregation_easy_2063_9a9ed4_combined_stress",
+    "category": "tables",
+    "subtype": "table_aggregation",
+    "difficulty": "easy",
+    "seed": 2063,
+    "question": "From the procurement table image, what is the total combined Qty across all rows belonging to the Compute department?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_aggregation_easy_2063_9a9ed4_combined_stress.png",
+    "ground_truth": {
+      "answer": "7",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-970",
+            "item": "GPU Node",
+            "dept": "Compute",
+            "qty": 5,
+            "unit_price": 75,
+            "total": 375
+          },
+          {
+            "sku": "SKU-992",
+            "item": "NVMe Array",
+            "dept": "Compute",
+            "qty": 2,
+            "unit_price": 45,
+            "total": 90
+          },
+          {
+            "sku": "SKU-634",
+            "item": "Edge Router",
+            "dept": "Storage",
+            "qty": 12,
+            "unit_price": 139,
+            "total": 1668
+          },
+          {
+            "sku": "SKU-990",
+            "item": "Firewall Unit",
+            "dept": "Networking",
+            "qty": 13,
+            "unit_price": 137,
+            "total": 1781
+          }
+        ],
+        "target_dept": "Compute"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-970",
+          "item": "GPU Node",
+          "dept": "Compute",
+          "qty": 5,
+          "unit_price": 75,
+          "total": 375
+        },
+        {
+          "sku": "SKU-992",
+          "item": "NVMe Array",
+          "dept": "Compute",
+          "qty": 2,
+          "unit_price": 45,
+          "total": 90
+        },
+        {
+          "sku": "SKU-634",
+          "item": "Edge Router",
+          "dept": "Storage",
+          "qty": 12,
+          "unit_price": 139,
+          "total": 1668
+        },
+        {
+          "sku": "SKU-990",
+          "item": "Firewall Unit",
+          "dept": "Networking",
+          "qty": 13,
+          "unit_price": 137,
+          "total": 1781
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_cell_lookup_easy_2064_2a93b7_combined_stress",
+    "category": "tables",
+    "subtype": "table_cell_lookup",
+    "difficulty": "easy",
+    "seed": 2064,
+    "question": "From the procurement table image, what is the Unit ($) price for SKU-777 (NVMe Array)?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_cell_lookup_easy_2064_2a93b7_combined_stress.png",
+    "ground_truth": {
+      "answer": "120",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-863",
+            "item": "GPU Node",
+            "dept": "Storage",
+            "qty": 12,
+            "unit_price": 84,
+            "total": 1008
+          },
+          {
+            "sku": "SKU-777",
+            "item": "NVMe Array",
+            "dept": "Networking",
+            "qty": 10,
+            "unit_price": 120,
+            "total": 1200
+          },
+          {
+            "sku": "SKU-160",
+            "item": "Edge Router",
+            "dept": "Storage",
+            "qty": 4,
+            "unit_price": 138,
+            "total": 552
+          },
+          {
+            "sku": "SKU-351",
+            "item": "Firewall Unit",
+            "dept": "Networking",
+            "qty": 14,
+            "unit_price": 60,
+            "total": 840
+          }
+        ],
+        "target_dept": "Storage"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-863",
+          "item": "GPU Node",
+          "dept": "Storage",
+          "qty": 12,
+          "unit_price": 84,
+          "total": 1008
+        },
+        {
+          "sku": "SKU-777",
+          "item": "NVMe Array",
+          "dept": "Networking",
+          "qty": 10,
+          "unit_price": 120,
+          "total": 1200
+        },
+        {
+          "sku": "SKU-160",
+          "item": "Edge Router",
+          "dept": "Storage",
+          "qty": 4,
+          "unit_price": 138,
+          "total": 552
+        },
+        {
+          "sku": "SKU-351",
+          "item": "Firewall Unit",
+          "dept": "Networking",
+          "qty": 14,
+          "unit_price": 60,
+          "total": 840
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_cell_lookup_medium_2065_389a44_combined_stress",
+    "category": "tables",
+    "subtype": "table_cell_lookup",
+    "difficulty": "medium",
+    "seed": 2065,
+    "question": "From the procurement table image, what is the Unit ($) price for SKU-162 (Telemetry Hub)?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_cell_lookup_medium_2065_389a44_combined_stress.png",
+    "ground_truth": {
+      "answer": "20",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-531",
+            "item": "GPU Node",
+            "dept": "Security",
+            "qty": 8,
+            "unit_price": 78,
+            "total": 624
+          },
+          {
+            "sku": "SKU-181",
+            "item": "NVMe Array",
+            "dept": "Analytics",
+            "qty": 13,
+            "unit_price": 63,
+            "total": 819
+          },
+          {
+            "sku": "SKU-518",
+            "item": "Edge Router",
+            "dept": "Security",
+            "qty": 8,
+            "unit_price": 19,
+            "total": 152
+          },
+          {
+            "sku": "SKU-522",
+            "item": "Firewall Unit",
+            "dept": "Networking",
+            "qty": 4,
+            "unit_price": 87,
+            "total": 348
+          },
+          {
+            "sku": "SKU-162",
+            "item": "Telemetry Hub",
+            "dept": "Storage",
+            "qty": 13,
+            "unit_price": 20,
+            "total": 260
+          },
+          {
+            "sku": "SKU-862",
+            "item": "Load Balancer",
+            "dept": "Analytics",
+            "qty": 9,
+            "unit_price": 45,
+            "total": 405
+          }
+        ],
+        "target_dept": "Security"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-531",
+          "item": "GPU Node",
+          "dept": "Security",
+          "qty": 8,
+          "unit_price": 78,
+          "total": 624
+        },
+        {
+          "sku": "SKU-181",
+          "item": "NVMe Array",
+          "dept": "Analytics",
+          "qty": 13,
+          "unit_price": 63,
+          "total": 819
+        },
+        {
+          "sku": "SKU-518",
+          "item": "Edge Router",
+          "dept": "Security",
+          "qty": 8,
+          "unit_price": 19,
+          "total": 152
+        },
+        {
+          "sku": "SKU-522",
+          "item": "Firewall Unit",
+          "dept": "Networking",
+          "qty": 4,
+          "unit_price": 87,
+          "total": 348
+        },
+        {
+          "sku": "SKU-162",
+          "item": "Telemetry Hub",
+          "dept": "Storage",
+          "qty": 13,
+          "unit_price": 20,
+          "total": 260
+        },
+        {
+          "sku": "SKU-862",
+          "item": "Load Balancer",
+          "dept": "Analytics",
+          "qty": 9,
+          "unit_price": 45,
+          "total": 405
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_aggregation_medium_2066_57f83c_combined_stress",
+    "category": "tables",
+    "subtype": "table_aggregation",
+    "difficulty": "medium",
+    "seed": 2066,
+    "question": "From the procurement table image, what is the total combined Qty across all rows belonging to the Security department?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_aggregation_medium_2066_57f83c_combined_stress.png",
+    "ground_truth": {
+      "answer": "33",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-841",
+            "item": "GPU Node",
+            "dept": "Security",
+            "qty": 15,
+            "unit_price": 91,
+            "total": 1365
+          },
+          {
+            "sku": "SKU-900",
+            "item": "NVMe Array",
+            "dept": "Security",
+            "qty": 18,
+            "unit_price": 48,
+            "total": 864
+          },
+          {
+            "sku": "SKU-426",
+            "item": "Edge Router",
+            "dept": "Storage",
+            "qty": 12,
+            "unit_price": 132,
+            "total": 1584
+          },
+          {
+            "sku": "SKU-150",
+            "item": "Firewall Unit",
+            "dept": "Analytics",
+            "qty": 13,
+            "unit_price": 58,
+            "total": 754
+          },
+          {
+            "sku": "SKU-109",
+            "item": "Telemetry Hub",
+            "dept": "Storage",
+            "qty": 7,
+            "unit_price": 109,
+            "total": 763
+          },
+          {
+            "sku": "SKU-211",
+            "item": "Load Balancer",
+            "dept": "Analytics",
+            "qty": 18,
+            "unit_price": 135,
+            "total": 2430
+          }
+        ],
+        "target_dept": "Security"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-841",
+          "item": "GPU Node",
+          "dept": "Security",
+          "qty": 15,
+          "unit_price": 91,
+          "total": 1365
+        },
+        {
+          "sku": "SKU-900",
+          "item": "NVMe Array",
+          "dept": "Security",
+          "qty": 18,
+          "unit_price": 48,
+          "total": 864
+        },
+        {
+          "sku": "SKU-426",
+          "item": "Edge Router",
+          "dept": "Storage",
+          "qty": 12,
+          "unit_price": 132,
+          "total": 1584
+        },
+        {
+          "sku": "SKU-150",
+          "item": "Firewall Unit",
+          "dept": "Analytics",
+          "qty": 13,
+          "unit_price": 58,
+          "total": 754
+        },
+        {
+          "sku": "SKU-109",
+          "item": "Telemetry Hub",
+          "dept": "Storage",
+          "qty": 7,
+          "unit_price": 109,
+          "total": 763
+        },
+        {
+          "sku": "SKU-211",
+          "item": "Load Balancer",
+          "dept": "Analytics",
+          "qty": 18,
+          "unit_price": 135,
+          "total": 2430
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_cell_lookup_medium_2067_32bcbd_combined_stress",
+    "category": "tables",
+    "subtype": "table_cell_lookup",
+    "difficulty": "medium",
+    "seed": 2067,
+    "question": "From the procurement table image, what is the Unit ($) price for SKU-192 (GPU Node)?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_cell_lookup_medium_2067_32bcbd_combined_stress.png",
+    "ground_truth": {
+      "answer": "79",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-192",
+            "item": "GPU Node",
+            "dept": "Storage",
+            "qty": 10,
+            "unit_price": 79,
+            "total": 790
+          },
+          {
+            "sku": "SKU-456",
+            "item": "NVMe Array",
+            "dept": "Storage",
+            "qty": 10,
+            "unit_price": 90,
+            "total": 900
+          },
+          {
+            "sku": "SKU-677",
+            "item": "Edge Router",
+            "dept": "Security",
+            "qty": 8,
+            "unit_price": 110,
+            "total": 880
+          },
+          {
+            "sku": "SKU-719",
+            "item": "Firewall Unit",
+            "dept": "Networking",
+            "qty": 10,
+            "unit_price": 116,
+            "total": 1160
+          },
+          {
+            "sku": "SKU-623",
+            "item": "Telemetry Hub",
+            "dept": "Compute",
+            "qty": 12,
+            "unit_price": 68,
+            "total": 816
+          },
+          {
+            "sku": "SKU-128",
+            "item": "Load Balancer",
+            "dept": "Analytics",
+            "qty": 14,
+            "unit_price": 127,
+            "total": 1778
+          }
+        ],
+        "target_dept": "Storage"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-192",
+          "item": "GPU Node",
+          "dept": "Storage",
+          "qty": 10,
+          "unit_price": 79,
+          "total": 790
+        },
+        {
+          "sku": "SKU-456",
+          "item": "NVMe Array",
+          "dept": "Storage",
+          "qty": 10,
+          "unit_price": 90,
+          "total": 900
+        },
+        {
+          "sku": "SKU-677",
+          "item": "Edge Router",
+          "dept": "Security",
+          "qty": 8,
+          "unit_price": 110,
+          "total": 880
+        },
+        {
+          "sku": "SKU-719",
+          "item": "Firewall Unit",
+          "dept": "Networking",
+          "qty": 10,
+          "unit_price": 116,
+          "total": 1160
+        },
+        {
+          "sku": "SKU-623",
+          "item": "Telemetry Hub",
+          "dept": "Compute",
+          "qty": 12,
+          "unit_price": 68,
+          "total": 816
+        },
+        {
+          "sku": "SKU-128",
+          "item": "Load Balancer",
+          "dept": "Analytics",
+          "qty": 14,
+          "unit_price": 127,
+          "total": 1778
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_cell_lookup_hard_2068_b9eb94_combined_stress",
+    "category": "tables",
+    "subtype": "table_cell_lookup",
+    "difficulty": "hard",
+    "seed": 2068,
+    "question": "From the procurement table image, what is the Unit ($) price for SKU-819 (Telemetry Hub)?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_cell_lookup_hard_2068_b9eb94_combined_stress.png",
+    "ground_truth": {
+      "answer": "111",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-470",
+            "item": "GPU Node",
+            "dept": "Storage",
+            "qty": 14,
+            "unit_price": 31,
+            "total": 434
+          },
+          {
+            "sku": "SKU-668",
+            "item": "NVMe Array",
+            "dept": "Security",
+            "qty": 13,
+            "unit_price": 112,
+            "total": 1456
+          },
+          {
+            "sku": "SKU-481",
+            "item": "Edge Router",
+            "dept": "Security",
+            "qty": 5,
+            "unit_price": 63,
+            "total": 315
+          },
+          {
+            "sku": "SKU-909",
+            "item": "Firewall Unit",
+            "dept": "Security",
+            "qty": 2,
+            "unit_price": 79,
+            "total": 158
+          },
+          {
+            "sku": "SKU-819",
+            "item": "Telemetry Hub",
+            "dept": "Analytics",
+            "qty": 12,
+            "unit_price": 111,
+            "total": 1332
+          },
+          {
+            "sku": "SKU-837",
+            "item": "Load Balancer",
+            "dept": "Analytics",
+            "qty": 14,
+            "unit_price": 126,
+            "total": 1764
+          },
+          {
+            "sku": "SKU-755",
+            "item": "Cache Cluster",
+            "dept": "Storage",
+            "qty": 15,
+            "unit_price": 111,
+            "total": 1665
+          },
+          {
+            "sku": "SKU-911",
+            "item": "Optical Switch",
+            "dept": "Compute",
+            "qty": 2,
+            "unit_price": 41,
+            "total": 82
+          }
+        ],
+        "target_dept": "Storage"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-470",
+          "item": "GPU Node",
+          "dept": "Storage",
+          "qty": 14,
+          "unit_price": 31,
+          "total": 434
+        },
+        {
+          "sku": "SKU-668",
+          "item": "NVMe Array",
+          "dept": "Security",
+          "qty": 13,
+          "unit_price": 112,
+          "total": 1456
+        },
+        {
+          "sku": "SKU-481",
+          "item": "Edge Router",
+          "dept": "Security",
+          "qty": 5,
+          "unit_price": 63,
+          "total": 315
+        },
+        {
+          "sku": "SKU-909",
+          "item": "Firewall Unit",
+          "dept": "Security",
+          "qty": 2,
+          "unit_price": 79,
+          "total": 158
+        },
+        {
+          "sku": "SKU-819",
+          "item": "Telemetry Hub",
+          "dept": "Analytics",
+          "qty": 12,
+          "unit_price": 111,
+          "total": 1332
+        },
+        {
+          "sku": "SKU-837",
+          "item": "Load Balancer",
+          "dept": "Analytics",
+          "qty": 14,
+          "unit_price": 126,
+          "total": 1764
+        },
+        {
+          "sku": "SKU-755",
+          "item": "Cache Cluster",
+          "dept": "Storage",
+          "qty": 15,
+          "unit_price": 111,
+          "total": 1665
+        },
+        {
+          "sku": "SKU-911",
+          "item": "Optical Switch",
+          "dept": "Compute",
+          "qty": 2,
+          "unit_price": 41,
+          "total": 82
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_aggregation_hard_2069_3de8f9_combined_stress",
+    "category": "tables",
+    "subtype": "table_aggregation",
+    "difficulty": "hard",
+    "seed": 2069,
+    "question": "From the procurement table image, what is the total combined Qty across all rows belonging to the Analytics department?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_aggregation_hard_2069_3de8f9_combined_stress.png",
+    "ground_truth": {
+      "answer": "20",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-140",
+            "item": "GPU Node",
+            "dept": "Analytics",
+            "qty": 10,
+            "unit_price": 106,
+            "total": 1060
+          },
+          {
+            "sku": "SKU-209",
+            "item": "NVMe Array",
+            "dept": "Analytics",
+            "qty": 10,
+            "unit_price": 109,
+            "total": 1090
+          },
+          {
+            "sku": "SKU-748",
+            "item": "Edge Router",
+            "dept": "Compute",
+            "qty": 3,
+            "unit_price": 85,
+            "total": 255
+          },
+          {
+            "sku": "SKU-305",
+            "item": "Firewall Unit",
+            "dept": "Compute",
+            "qty": 14,
+            "unit_price": 134,
+            "total": 1876
+          },
+          {
+            "sku": "SKU-514",
+            "item": "Telemetry Hub",
+            "dept": "Networking",
+            "qty": 17,
+            "unit_price": 60,
+            "total": 1020
+          },
+          {
+            "sku": "SKU-152",
+            "item": "Load Balancer",
+            "dept": "Security",
+            "qty": 16,
+            "unit_price": 85,
+            "total": 1360
+          },
+          {
+            "sku": "SKU-482",
+            "item": "Cache Cluster",
+            "dept": "Compute",
+            "qty": 15,
+            "unit_price": 77,
+            "total": 1155
+          },
+          {
+            "sku": "SKU-120",
+            "item": "Optical Switch",
+            "dept": "Security",
+            "qty": 6,
+            "unit_price": 55,
+            "total": 330
+          }
+        ],
+        "target_dept": "Analytics"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-140",
+          "item": "GPU Node",
+          "dept": "Analytics",
+          "qty": 10,
+          "unit_price": 106,
+          "total": 1060
+        },
+        {
+          "sku": "SKU-209",
+          "item": "NVMe Array",
+          "dept": "Analytics",
+          "qty": 10,
+          "unit_price": 109,
+          "total": 1090
+        },
+        {
+          "sku": "SKU-748",
+          "item": "Edge Router",
+          "dept": "Compute",
+          "qty": 3,
+          "unit_price": 85,
+          "total": 255
+        },
+        {
+          "sku": "SKU-305",
+          "item": "Firewall Unit",
+          "dept": "Compute",
+          "qty": 14,
+          "unit_price": 134,
+          "total": 1876
+        },
+        {
+          "sku": "SKU-514",
+          "item": "Telemetry Hub",
+          "dept": "Networking",
+          "qty": 17,
+          "unit_price": 60,
+          "total": 1020
+        },
+        {
+          "sku": "SKU-152",
+          "item": "Load Balancer",
+          "dept": "Security",
+          "qty": 16,
+          "unit_price": 85,
+          "total": 1360
+        },
+        {
+          "sku": "SKU-482",
+          "item": "Cache Cluster",
+          "dept": "Compute",
+          "qty": 15,
+          "unit_price": 77,
+          "total": 1155
+        },
+        {
+          "sku": "SKU-120",
+          "item": "Optical Switch",
+          "dept": "Security",
+          "qty": 6,
+          "unit_price": 55,
+          "total": 330
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "tables_table_cell_lookup_hard_2070_5103aa_combined_stress",
+    "category": "tables",
+    "subtype": "table_cell_lookup",
+    "difficulty": "hard",
+    "seed": 2070,
+    "question": "From the procurement table image, what is the Unit ($) price for SKU-596 (Firewall Unit)?",
+    "image_path": "outputs\\demo_stress\\images\\tables_table_cell_lookup_hard_2070_5103aa_combined_stress.png",
+    "ground_truth": {
+      "answer": "38",
+      "answer_type": "numeric",
+      "tolerance": 0.0,
+      "aliases": [],
+      "metadata": {
+        "rows": [
+          {
+            "sku": "SKU-484",
+            "item": "GPU Node",
+            "dept": "Compute",
+            "qty": 7,
+            "unit_price": 74,
+            "total": 518
+          },
+          {
+            "sku": "SKU-238",
+            "item": "NVMe Array",
+            "dept": "Analytics",
+            "qty": 6,
+            "unit_price": 123,
+            "total": 738
+          },
+          {
+            "sku": "SKU-620",
+            "item": "Edge Router",
+            "dept": "Networking",
+            "qty": 2,
+            "unit_price": 30,
+            "total": 60
+          },
+          {
+            "sku": "SKU-596",
+            "item": "Firewall Unit",
+            "dept": "Security",
+            "qty": 9,
+            "unit_price": 38,
+            "total": 342
+          },
+          {
+            "sku": "SKU-392",
+            "item": "Telemetry Hub",
+            "dept": "Analytics",
+            "qty": 15,
+            "unit_price": 135,
+            "total": 2025
+          },
+          {
+            "sku": "SKU-762",
+            "item": "Load Balancer",
+            "dept": "Analytics",
+            "qty": 9,
+            "unit_price": 139,
+            "total": 1251
+          },
+          {
+            "sku": "SKU-551",
+            "item": "Cache Cluster",
+            "dept": "Networking",
+            "qty": 7,
+            "unit_price": 50,
+            "total": 350
+          },
+          {
+            "sku": "SKU-450",
+            "item": "Optical Switch",
+            "dept": "Compute",
+            "qty": 7,
+            "unit_price": 82,
+            "total": 574
+          }
+        ],
+        "target_dept": "Compute"
+      }
+    },
+    "choices": [],
+    "tags": [
+      "table",
+      "ocr",
+      "document",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "rows": [
+        {
+          "sku": "SKU-484",
+          "item": "GPU Node",
+          "dept": "Compute",
+          "qty": 7,
+          "unit_price": 74,
+          "total": 518
+        },
+        {
+          "sku": "SKU-238",
+          "item": "NVMe Array",
+          "dept": "Analytics",
+          "qty": 6,
+          "unit_price": 123,
+          "total": 738
+        },
+        {
+          "sku": "SKU-620",
+          "item": "Edge Router",
+          "dept": "Networking",
+          "qty": 2,
+          "unit_price": 30,
+          "total": 60
+        },
+        {
+          "sku": "SKU-596",
+          "item": "Firewall Unit",
+          "dept": "Security",
+          "qty": 9,
+          "unit_price": 38,
+          "total": 342
+        },
+        {
+          "sku": "SKU-392",
+          "item": "Telemetry Hub",
+          "dept": "Analytics",
+          "qty": 15,
+          "unit_price": 135,
+          "total": 2025
+        },
+        {
+          "sku": "SKU-762",
+          "item": "Load Balancer",
+          "dept": "Analytics",
+          "qty": 9,
+          "unit_price": 139,
+          "total": 1251
+        },
+        {
+          "sku": "SKU-551",
+          "item": "Cache Cluster",
+          "dept": "Networking",
+          "qty": 7,
+          "unit_price": 50,
+          "total": 350
+        },
+        {
+          "sku": "SKU-450",
+          "item": "Optical Switch",
+          "dept": "Compute",
+          "qty": 7,
+          "unit_price": 82,
+          "total": 574
+        }
+      ],
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_easy_2071_65b594_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "easy",
+    "seed": 2071,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_easy_2071_65b594_combined_stress.png",
+    "ground_truth": {
+      "answer": "R3C3",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R3,C3",
+        "(3, 3)"
+      ],
+      "metadata": {
+        "row": 3,
+        "col": 3,
+        "panel_a_cell": [
+          "teal",
+          "triangle"
+        ],
+        "panel_b_cell": [
+          "green",
+          "square"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 3,
+      "diff_coord": "R3C3",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_easy_2072_782d6d_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "easy",
+    "seed": 2072,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_easy_2072_782d6d_combined_stress.png",
+    "ground_truth": {
+      "answer": "R2C2",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R2,C2",
+        "(2, 2)"
+      ],
+      "metadata": {
+        "row": 2,
+        "col": 2,
+        "panel_a_cell": [
+          "amber",
+          "square"
+        ],
+        "panel_b_cell": [
+          "teal",
+          "diamond"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 3,
+      "diff_coord": "R2C2",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_easy_2073_d5d560_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "easy",
+    "seed": 2073,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_easy_2073_d5d560_combined_stress.png",
+    "ground_truth": {
+      "answer": "R1C2",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R1,C2",
+        "(1, 2)"
+      ],
+      "metadata": {
+        "row": 1,
+        "col": 2,
+        "panel_a_cell": [
+          "teal",
+          "diamond"
+        ],
+        "panel_b_cell": [
+          "purple",
+          "circle"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "easy",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 3,
+      "diff_coord": "R1C2",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_medium_2074_2a03b9_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "medium",
+    "seed": 2074,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_medium_2074_2a03b9_combined_stress.png",
+    "ground_truth": {
+      "answer": "R1C4",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R1,C4",
+        "(1, 4)"
+      ],
+      "metadata": {
+        "row": 1,
+        "col": 4,
+        "panel_a_cell": [
+          "teal",
+          "diamond"
+        ],
+        "panel_b_cell": [
+          "green",
+          "diamond"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 4,
+      "diff_coord": "R1C4",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_medium_2075_5f27ae_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "medium",
+    "seed": 2075,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_medium_2075_5f27ae_combined_stress.png",
+    "ground_truth": {
+      "answer": "R3C2",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R3,C2",
+        "(3, 2)"
+      ],
+      "metadata": {
+        "row": 3,
+        "col": 2,
+        "panel_a_cell": [
+          "blue",
+          "square"
+        ],
+        "panel_b_cell": [
+          "teal",
+          "square"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 4,
+      "diff_coord": "R3C2",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_medium_2076_f3f18b_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "medium",
+    "seed": 2076,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_medium_2076_f3f18b_combined_stress.png",
+    "ground_truth": {
+      "answer": "R4C3",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R4,C3",
+        "(4, 3)"
+      ],
+      "metadata": {
+        "row": 4,
+        "col": 3,
+        "panel_a_cell": [
+          "teal",
+          "diamond"
+        ],
+        "panel_b_cell": [
+          "red",
+          "diamond"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "medium",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 4,
+      "diff_coord": "R4C3",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_hard_2077_d80b35_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "hard",
+    "seed": 2077,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_hard_2077_d80b35_combined_stress.png",
+    "ground_truth": {
+      "answer": "R5C5",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R5,C5",
+        "(5, 5)"
+      ],
+      "metadata": {
+        "row": 5,
+        "col": 5,
+        "panel_a_cell": [
+          "red",
+          "triangle"
+        ],
+        "panel_b_cell": [
+          "red",
+          "diamond"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 5,
+      "diff_coord": "R5C5",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_hard_2078_dbc9d3_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "hard",
+    "seed": 2078,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_hard_2078_dbc9d3_combined_stress.png",
+    "ground_truth": {
+      "answer": "R2C2",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R2,C2",
+        "(2, 2)"
+      ],
+      "metadata": {
+        "row": 2,
+        "col": 2,
+        "panel_a_cell": [
+          "amber",
+          "square"
+        ],
+        "panel_b_cell": [
+          "amber",
+          "diamond"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 5,
+      "diff_coord": "R2C2",
+      "perturbation": "combined_stress"
+    }
+  },
+  {
+    "task_id": "comparison_spot_the_difference_hard_2079_707168_combined_stress",
+    "category": "comparison",
+    "subtype": "spot_the_difference",
+    "difficulty": "hard",
+    "seed": 2079,
+    "question": "Compare Panel A and Panel B. Exactly one cell differs. Identify its coordinate using R<row>C<col> notation (e.g., R1C1).",
+    "image_path": "outputs\\demo_stress\\images\\comparison_spot_the_difference_hard_2079_707168_combined_stress.png",
+    "ground_truth": {
+      "answer": "R3C2",
+      "answer_type": "exact_string",
+      "tolerance": 0.0,
+      "aliases": [
+        "R3,C2",
+        "(3, 2)"
+      ],
+      "metadata": {
+        "row": 3,
+        "col": 2,
+        "panel_a_cell": [
+          "red",
+          "square"
+        ],
+        "panel_b_cell": [
+          "red",
+          "circle"
+        ]
+      }
+    },
+    "choices": [],
+    "tags": [
+      "comparison",
+      "anomaly",
+      "hard",
+      "perturbation:combined_stress"
+    ],
+    "spec": {
+      "grid_size": 5,
+      "diff_coord": "R3C2",
+      "perturbation": "combined_stress"
+    }
+  }
+]
