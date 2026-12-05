@@ -1,0 +1,4 @@
+[
+  "tests/test_outputs.py::test_click_baseline_imports_and_cli_help",
+  "tests/test_outputs.py::test_stimulus_image_intact"
+]

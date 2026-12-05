@@ -1,0 +1,3 @@
+[
+  "tests/test_outputs.py::test_visual_prediction_matches_ground_truth"
+]

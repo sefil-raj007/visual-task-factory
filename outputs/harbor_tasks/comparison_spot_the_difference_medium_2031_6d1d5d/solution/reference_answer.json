@@ -1,0 +1,10 @@
+{
+  "task_id": "comparison_spot_the_difference_medium_2031_6d1d5d",
+  "answer": "R3C2",
+  "answer_type": "exact_string",
+  "tolerance": 0.0,
+  "aliases": [
+    "R3,C2",
+    "(3, 2)"
+  ]
+}

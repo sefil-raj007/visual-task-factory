@@ -1,0 +1,26 @@
+version = "0.25.0"
+
+[metadata]
+task_id = "comparison_spot_the_difference_medium_2031_6d1d5d"
+category = "comparison"
+subtype = "spot_the_difference"
+difficulty = "medium"
+seed = 2031
+repo = "https://github.com/pallets/click"
+base_commit = "8b19813f2bfca99f1018a587a8cf54fc959f2e5d"
+license = "BSD-3-Clause"
+author_name = "Visual Task Factory"
+answer_type = "exact_string"
+
+[verifier]
+timeout_sec = 120.0
+reward_pass = 1.0
+reward_fail = 0.0
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048

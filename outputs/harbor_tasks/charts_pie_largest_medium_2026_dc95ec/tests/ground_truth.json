@@ -1,0 +1,15 @@
+{
+  "answer": "East",
+  "answer_type": "exact_string",
+  "tolerance": 0.0,
+  "aliases": [],
+  "metadata": {
+    "shares": {
+      "North": 16,
+      "South": 12,
+      "East": 29,
+      "West": 20,
+      "Central": 23
+    }
+  }
+}

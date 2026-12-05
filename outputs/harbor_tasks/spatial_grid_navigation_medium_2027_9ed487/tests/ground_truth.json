@@ -1,0 +1,40 @@
+{
+  "answer": "8",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "aliases": [],
+  "metadata": {
+    "grid_size": 5,
+    "walls": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "shortest_steps": 8
+  }
+}

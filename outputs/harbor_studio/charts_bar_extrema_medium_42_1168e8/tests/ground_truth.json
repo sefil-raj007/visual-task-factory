@@ -1,0 +1,20 @@
+{
+  "answer": "Eta",
+  "answer_type": "exact_string",
+  "tolerance": 0.0,
+  "aliases": [
+    "Eta (86)"
+  ],
+  "metadata": {
+    "values": {
+      "Alpha": 36,
+      "Beta": 30,
+      "Gamma": 53,
+      "Delta": 45,
+      "Epsilon": 65,
+      "Zeta": 77,
+      "Eta": 86
+    },
+    "mode": "tallest"
+  }
+}

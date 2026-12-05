@@ -1,0 +1,59 @@
+{
+  "answer": "34",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "aliases": [],
+  "metadata": {
+    "rows": [
+      {
+        "sku": "SKU-545",
+        "item": "GPU Node",
+        "dept": "Compute",
+        "qty": 12,
+        "unit_price": 94,
+        "total": 1128
+      },
+      {
+        "sku": "SKU-356",
+        "item": "NVMe Array",
+        "dept": "Storage",
+        "qty": 18,
+        "unit_price": 89,
+        "total": 1602
+      },
+      {
+        "sku": "SKU-809",
+        "item": "Edge Router",
+        "dept": "Compute",
+        "qty": 12,
+        "unit_price": 87,
+        "total": 1044
+      },
+      {
+        "sku": "SKU-124",
+        "item": "Firewall Unit",
+        "dept": "Security",
+        "qty": 5,
+        "unit_price": 42,
+        "total": 210
+      },
+      {
+        "sku": "SKU-361",
+        "item": "Telemetry Hub",
+        "dept": "Storage",
+        "qty": 16,
+        "unit_price": 135,
+        "total": 2160
+      },
+      {
+        "sku": "SKU-693",
+        "item": "Load Balancer",
+        "dept": "Compute",
+        "qty": 10,
+        "unit_price": 110,
+        "total": 1100
+      }
+    ],
+    "target_dept": "Compute"
+  }
+}

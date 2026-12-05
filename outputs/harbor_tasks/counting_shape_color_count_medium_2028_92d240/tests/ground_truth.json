@@ -1,0 +1,12 @@
+{
+  "answer": "10",
+  "answer_type": "numeric",
+  "tolerance": 0.0,
+  "aliases": [],
+  "metadata": {
+    "target_color": "blue",
+    "target_shape": "triangle",
+    "target_count": 10,
+    "total_objects": 17
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "answer": "110",
+  "answer_type": "numeric",
+  "tolerance": 4.0,
+  "aliases": [],
+  "metadata": {
+    "max_val": 120,
+    "exact_value": 110
+  }
+}
